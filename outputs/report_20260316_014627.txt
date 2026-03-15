@@ -1,0 +1,9 @@
+============================================================
+OPTIONS RISK ENGINE - SUMMARY REPORT
+============================================================
+Ticker: ^NSEI | Date: 2026-03-16 01:46:27
+
+[VOL FORECAST]
+Current Vol: 16.82% | Regime: EXTREME | Percentile: 86th
+Mean Forecasted Vol: 17.19%
+
